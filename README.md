@@ -1,5 +1,7 @@
 # Flask Docker Application
 
+![Banner: a lab flask inside an open shipping container on a rail car, a bell on a post, and a small container car backing up along a dotted line on a second track](docs/banner.png)
+
 Portfolio: https://suphanut.pages.dev
 
 A RESTful Flask API that runs in a Docker container. It has CI/CD pipelines in Jenkins and GitHub Actions, and sends notifications through N8N.
