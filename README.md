@@ -392,7 +392,7 @@ markers =
     unit: marks tests as unit tests
 ```
 
-Note: pytest reads `pytest.ini` only from a `[pytest]` section. `[tool:pytest]` is the section name for `setup.cfg`. So pytest likely ignores these options. Both pipelines pass `-v --tb=short` on the command line.
+Note: pytest reads `pytest.ini` only from a `[pytest]` section. `[tool:pytest]` is the section name for `setup.cfg`. So pytest ignores these options. Both pipelines pass `-v --tb=short` on the command line.
 
 ### Test Reports in CI
 
@@ -506,7 +506,7 @@ Differences between the pipelines:
 - The GitHub Actions deploy and rollback jobs do not deploy anything. Their `docker` commands are commented out.
 - A failed N8N webhook call does not fail the job.
 - The tests cover `/api/hello` only. `/api/goodbye` and `/api/users` have no tests.
-- pytest likely ignores the options in `pytest.ini` (see [Test Configuration](#test-configuration)).
+- pytest ignores the options in `pytest.ini` (see [Test Configuration](#test-configuration)).
 - The port is fixed at 5000 in `app.py`.
 - The Docker image runs the app with `python app.py`, which starts Flask's built-in server.
 
