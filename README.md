@@ -330,8 +330,6 @@ flask-docker-app-multibranch/
 ├── .github/
 │   └── workflows/
 │       └── main.yml            # GitHub Actions workflow
-├── docs/
-│   └── banner.png              # Banner image (not shown in this README)
 ├── tests/
 │   ├── __init__.py             # Test package initializer
 │   ├── conftest.py             # Adds the project root to the import path
